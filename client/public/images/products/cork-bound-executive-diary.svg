@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Cork-Bound Executive Diary 2027">
+  <defs>
+    <linearGradient id="g-cork-bound-executive-diary" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4F1E8" />
+      <stop offset="100%" stop-color="#FAF8F3" />
+    </linearGradient>
+  </defs>
+  <rect width="220" height="220" rx="20" fill="url(#g-cork-bound-executive-diary)" />
+  <rect x="8" y="8" width="204" height="204" rx="16" fill="none" stroke="#B68A35" stroke-opacity="0.35" stroke-width="1.5" />
+  
+        <rect x="68" y="46" width="84" height="124" rx="10" fill="#23533A" />
+        <rect x="68" y="46" width="16" height="124" rx="4" fill="#B68A35" />
+        <rect x="96" y="74" width="42" height="18" rx="4" fill="#FAF8F3" />
+        <line x1="96" y1="112" x2="138" y2="112" stroke="#FAF8F3" stroke-width="4" stroke-linecap="round" />
+        <line x1="96" y1="128" x2="130" y2="128" stroke="#FAF8F3" stroke-width="4" stroke-linecap="round" />
+      
+  <rect x="148" y="16" width="54" height="22" rx="11" fill="#143D2B" />
+  <text x="175" y="31" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FAF8F3" text-anchor="middle">ECO 89</text>
+  <text x="110" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#143D2B" text-anchor="middle">Cork-Bound Executive D…</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Handcrafted Sandalwood &amp; Rose Incense Cones">
+  <defs>
+    <linearGradient id="g-sandalwood-rose-incense-cones" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBF3E0" />
+      <stop offset="100%" stop-color="#FAF8F3" />
+    </linearGradient>
+  </defs>
+  <rect width="220" height="220" rx="20" fill="url(#g-sandalwood-rose-incense-cones)" />
+  <rect x="8" y="8" width="204" height="204" rx="16" fill="none" stroke="#C89B3C" stroke-opacity="0.35" stroke-width="1.5" />
+  
+        <path d="M110 46 C122 64, 122 80, 110 88 C98 80, 98 64, 110 46 Z" fill="#C89B3C" />
+        <path d="M54 114 Q110 166 166 114 Z" fill="#7A2E1D" />
+        <ellipse cx="110" cy="114" rx="56" ry="12" fill="#C89B3C" opacity="0.88" />
+        <circle cx="110" cy="146" r="6" fill="#C89B3C" />
+      
+  <rect x="148" y="16" width="54" height="22" rx="11" fill="#143D2B" />
+  <text x="175" y="31" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FAF8F3" text-anchor="middle">ECO 64</text>
+  <text x="110" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#143D2B" text-anchor="middle">Handcrafted Sandalwood…</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Nilgiri Whole-Leaf Spiced Chai Tin">
+  <defs>
+    <linearGradient id="g-nilgiri-spiced-chai-tin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F3E6" />
+      <stop offset="100%" stop-color="#FAF8F3" />
+    </linearGradient>
+  </defs>
+  <rect width="220" height="220" rx="20" fill="url(#g-nilgiri-spiced-chai-tin)" />
+  <rect x="8" y="8" width="204" height="204" rx="16" fill="none" stroke="#C89B3C" stroke-opacity="0.35" stroke-width="1.5" />
+  
+        <rect x="82" y="52" width="56" height="14" rx="5" fill="#C89B3C" />
+        <rect x="70" y="68" width="80" height="96" rx="18" fill="#1D4B36" />
+        <rect x="78" y="92" width="64" height="40" rx="8" fill="#FAF8F3" />
+        <path d="M110 100 C118 100, 122 110, 110 122 C98 110, 102 100, 110 100 Z" fill="#C89B3C" />
+      
+  <rect x="148" y="16" width="54" height="22" rx="11" fill="#143D2B" />
+  <text x="175" y="31" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FAF8F3" text-anchor="middle">ECO 85</text>
+  <text x="110" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#143D2B" text-anchor="middle">Nilgiri Whole-Leaf Spi…</text>
+</svg>

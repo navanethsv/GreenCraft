@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Recycled Cork Coaster Set of 4">
+  <defs>
+    <linearGradient id="g-recycled-cork-coaster-set" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8F3EE" />
+      <stop offset="100%" stop-color="#FAF8F3" />
+    </linearGradient>
+  </defs>
+  <rect width="220" height="220" rx="20" fill="url(#g-recycled-cork-coaster-set)" />
+  <rect x="8" y="8" width="204" height="204" rx="16" fill="none" stroke="#C89B3C" stroke-opacity="0.35" stroke-width="1.5" />
+  
+        <rect x="92" y="42" width="36" height="14" rx="4" fill="#C89B3C" />
+        <rect x="84" y="58" width="52" height="114" rx="14" fill="#143D2B" />
+        <rect x="84" y="96" width="52" height="26" fill="#C89B3C" opacity="0.9" />
+        <circle cx="110" cy="109" r="7" fill="#FAF8F3" />
+      
+  <rect x="148" y="16" width="54" height="22" rx="11" fill="#143D2B" />
+  <text x="175" y="31" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FAF8F3" text-anchor="middle">ECO 88</text>
+  <text x="110" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#143D2B" text-anchor="middle">Recycled Cork Coaster …</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Recycled PET Felt Laptop Sleeve 15&quot;">
+  <defs>
+    <linearGradient id="g-recycled-pet-laptop-sleeve" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAEFE9" />
+      <stop offset="100%" stop-color="#FAF8F3" />
+    </linearGradient>
+  </defs>
+  <rect width="220" height="220" rx="20" fill="url(#g-recycled-pet-laptop-sleeve)" />
+  <rect x="8" y="8" width="204" height="204" rx="16" fill="none" stroke="#A98232" stroke-opacity="0.35" stroke-width="1.5" />
+  
+        <path d="M84 74 C84 44, 136 44, 136 74" fill="none" stroke="#A98232" stroke-width="8" stroke-linecap="round" />
+        <rect x="64" y="74" width="92" height="94" rx="12" fill="#143D2B" />
+        <circle cx="110" cy="120" r="18" fill="#A98232" opacity="0.92" />
+        <path d="M102 120 L110 110 L118 120 L110 130 Z" fill="#FAF8F3" />
+      
+  <rect x="148" y="16" width="54" height="22" rx="11" fill="#143D2B" />
+  <text x="175" y="31" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FAF8F3" text-anchor="middle">ECO 72</text>
+  <text x="110" y="196" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#143D2B" text-anchor="middle">Recycled PET Felt Lapt…</text>
+</svg>
